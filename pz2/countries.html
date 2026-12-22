@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Перелік країн довідника">
+    <meta name="author" content="Євлахов Д. Ю.">
+    <title>Країни світу</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <!--[if lte IE 9]>
+    <script src="js/ie.js"></script>
+    <link rel="stylesheet" href="css/ie.css">
+    <![endif]-->
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="header__title">Географічний довідник країн світу</a>
+        <nav class="header__nav">
+            <ul class="header__nav-list">
+                <li class="header__nav-item"><a href="index.html" class="header__nav-link">Головна</a></li>
+                <li class="header__nav-item"><a href="countries.html" class="header__nav-link header__nav-link--active">Країни</a></li>
+                <li class="header__nav-item"><a href="facts.html" class="header__nav-link">Факти</a></li>
+                <li class="header__nav-item"><a href="contact.html" class="header__nav-link">Контакти</a></li>
+            </ul>
+        </nav>
+        <form action="countries.html" method="get" class="search">
+            <label for="q" class="search__label">Пошук країни</label>
+            <input type="search" id="q" name="q" size="27" placeholder="Наприклад, Італія" class="search__input">
+            <button type="submit" class="search__button">Знайти</button>
+        </form>
+    </header>
+    <main class="main">
+        <h1 class="main__title">Країни світу</h1>
+        <p id="message" class="message"></p>
+        <section class="main__section">
+            <h2>Європа</h2>
+            <ul class="country-list">
+                <li class="country-list__item">
+                    <img src="img/flag_france.png" alt="Прапор Франції" class="country-list__flag">
+                    <h3 class="country-list__name">Франція</h3>
+                    <ul>
+                        <li>Столиця: Париж</li>
+                        <li>Населення: 66 млн</li>
+                        <li>Площа: 551 695 км²</li>
+                        <li>Мова: французька</li>
+                        <li>Валюта: євро</li>
+                    </ul>
+                    <a href="country/france.html">Докладніше</a>
+                </li>
+                <li class="country-list__item">
+                    <img src="img/flag_germany.png" alt="Прапор Німеччини" class="country-list__flag">
+                    <h3 class="country-list__name">Німеччина</h3>
+                    <ul>
+                        <li>Столиця: Берлін</li>
+                        <li>Населення: 83 млн</li>
+                        <li>Площа: 357 386 км²</li>
+                        <li>Мова: німецька</li>
+                        <li>Валюта: євро</li>
+                    </ul>
+                    <a href="country/germany.html">Докладніше</a>
+                </li>
+                <li class="country-list__item">
+                    <img src="img/flag_italy.png" alt="Прапор Італії" class="country-list__flag">
+                    <h3 class="country-list__name">Італія</h3>
+                    <ul>
+                        <li>Столиця: Рим</li>
+                        <li>Населення: 59 млн</li>
+                        <li>Площа: 301 340 км²</li>
+                        <li>Мова: італійська</li>
+                        <li>Валюта: євро</li>
+                    </ul>
+                    <a href="country/italy.html">Докладніше</a>
+                </li>
+                <li class="country-list__item">
+                    <img src="img/flag_spain.png" alt="Прапор Іспанії" class="country-list__flag">
+                    <h3 class="country-list__name">Іспанія</h3>
+                    <ul>
+                        <li>Столиця: Мадрид</li>
+                        <li>Населення: 49 млн</li>
+                        <li>Площа: 505 992 км²</li>
+                        <li>Мова: іспанська</li>
+                        <li>Валюта: євро</li>
+                    </ul>
+                    <a href="country/spain.html">Докладніше</a>
+                </li>
+            </ul>
+        </section>
+        <section class="main__section facts">
+            <h2>Цікаві факти</h2>
+            <div class="facts__list">
+                <div class="facts__item">
+                    <img class="facts__image" src="img/fact_canada.jpg" alt="Гірське озеро в Канаді">
+                    <span class="facts__description">Канада має більше озер, ніж будь-яка інша країна світу.</span>
+                </div>
+                <div class="facts__item">
+                    <img class="facts__image" src="img/fact_vatican.jpg" alt="Площа Святого Петра у Ватикані">
+                    <span class="facts__description">Ватикан – найменша країна світу за площею та населенням.</span>
+                </div>
+                <div class="facts__item">
+                    <img class="facts__image" src="img/fact_iceland.jpg" alt="Водоспад в Ісландії">
+                    <span class="facts__description">Ісландія використовує геотермальну енергію для обігріву близько 90 % будинків.</span>
+                </div>
+            </div>
+            <p><a href="facts.html">Усі факти</a></p>
+        </section>
+    </main>
+    <footer class="footer">
+        <p><a href="sitemap.html" class="footer__link">Карта сайту</a> | <a href="contact.html" class="footer__link">Контакти</a></p>
+        <p>Географічний довідник, 2026</p>
+    </footer>
+    <script src="js/search.js"></script>
+</body>
+</html>

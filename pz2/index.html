@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Довідник із короткими даними про країни світу">
+    <meta name="author" content="Євлахов Д. Ю.">
+    <title>Географічний довідник країн світу</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <!--[if lte IE 9]>
+    <script src="js/ie.js"></script>
+    <link rel="stylesheet" href="css/ie.css">
+    <![endif]-->
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="header__title">Географічний довідник країн світу</a>
+        <nav class="header__nav">
+            <ul class="header__nav-list">
+                <li class="header__nav-item"><a href="index.html" class="header__nav-link header__nav-link--active">Головна</a></li>
+                <li class="header__nav-item"><a href="countries.html" class="header__nav-link">Країни</a></li>
+                <li class="header__nav-item"><a href="facts.html" class="header__nav-link">Факти</a></li>
+                <li class="header__nav-item"><a href="contact.html" class="header__nav-link">Контакти</a></li>
+            </ul>
+        </nav>
+        <form action="countries.html" method="get" class="search">
+            <label for="q" class="search__label">Пошук країни</label>
+            <input type="search" id="q" name="q" size="27" placeholder="Наприклад, Італія" class="search__input">
+            <button type="submit" class="search__button">Знайти</button>
+        </form>
+    </header>
+    <main class="main">
+        <h1 class="main__title">Дізнайтеся більше про країни світу</h1>
+        <section class="main__section">
+            <p>Столиця, населення, площа, мова і валюта кожної країни на одній сторінці.</p>
+            <a href="countries.html" class="button">Обрати країну</a>
+        </section>
+        <section id="statistics" class="main__section statistics">
+            <h2>Статистика країн</h2>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Країна</th>
+                        <th>Населення</th>
+                        <th>Площа, км²</th>
+                        <th>Столиця</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><a href="country/france.html">Франція</a></td>
+                        <td>66 млн</td>
+                        <td>551 695</td>
+                        <td>Париж</td>
+                    </tr>
+                    <tr>
+                        <td><a href="country/germany.html">Німеччина</a></td>
+                        <td>83 млн</td>
+                        <td>357 386</td>
+                        <td>Берлін</td>
+                    </tr>
+                    <tr>
+                        <td><a href="country/italy.html">Італія</a></td>
+                        <td>59 млн</td>
+                        <td>301 340</td>
+                        <td>Рим</td>
+                    </tr>
+                    <tr>
+                        <td><a href="country/spain.html">Іспанія</a></td>
+                        <td>49 млн</td>
+                        <td>505 992</td>
+                        <td>Мадрид</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="media" class="main__section">
+            <h2>Подивитись</h2>
+            <div class="media">
+                <div class="media__item">
+                    <h3>Відео</h3>
+                    <p>Краєвиди та міста різних країн світу.</p>
+                    <video controls poster="img/fact_canada.jpg" class="media__video">
+                        <source src="media/travel.mp4" type="video/mp4">
+                        Ваш браузер не підтримує відео.
+                    </video>
+                </div>
+                <div class="media__item">
+                    <h3>Аудіо</h3>
+                    <p>Приклад ритму ударних інструментів.</p>
+                    <audio controls class="media__audio">
+                        <source src="media/drums.m4a" type="audio/mp4">
+                        Ваш браузер не підтримує аудіо.
+                    </audio>
+                </div>
+            </div>
+        </section>
+        <section id="trends" class="main__section trend">
+            <h2>Зараз у тренді</h2>
+            <div class="trend__list">
+                <article class="trend__item">
+                    <img src="img/trend_1.png" alt="Валізи в аеропорту" class="trend__image">
+                    <a href="countries.html" class="trend__link">Які країни Європи обрати для подорожі</a>
+                </article>
+                <article class="trend__item">
+                    <img src="img/trend_2.png" alt="Місто біля річки, вигляд згори" class="trend__image">
+                    <a href="facts.html" class="trend__link">Цікаві факти про країни світу</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p><a href="sitemap.html" class="footer__link">Карта сайту</a> | <a href="contact.html" class="footer__link">Контакти</a></p>
+        <p>Географічний довідник, 2026</p>
+    </footer>
+</body>
+</html>
