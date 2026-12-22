@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Цікаві факти про країни світу">
+    <meta name="author" content="Євлахов Д. Ю.">
+    <title>Цікаві факти</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/flex.css">
+    <!--[if lte IE 9]>
+    <script src="js/ie.js"></script>
+    <link rel="stylesheet" href="css/ie.css">
+    <![endif]-->
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="header__title">Географічний довідник країн світу</a>
+        <nav class="header__nav">
+            <ul class="header__nav-list">
+                <li class="header__nav-item"><a href="index.html" class="header__nav-link">Головна</a></li>
+                <li class="header__nav-item"><a href="countries.html" class="header__nav-link">Країни</a></li>
+                <li class="header__nav-item"><a href="facts.html" class="header__nav-link header__nav-link--active">Факти</a></li>
+                <li class="header__nav-item"><a href="contact.html" class="header__nav-link">Контакти</a></li>
+            </ul>
+        </nav>
+        <form action="countries.html" method="get" class="search">
+            <label for="q" class="search__label">Пошук країни</label>
+            <input type="search" id="q" name="q" size="27" placeholder="Наприклад, Італія" class="search__input">
+            <button type="submit" class="search__button">Знайти</button>
+        </form>
+    </header>
+    <main class="main">
+        <h1 class="main__title">Цікаві факти про країни світу</h1>
+        <section class="main__section facts">
+            <div class="facts__list">
+                <div class="facts__item">
+                    <img class="facts__image" src="img/fact_canada.jpg" alt="Гірське озеро в Канаді">
+                    <span class="facts__description">Канада має більше озер, ніж будь-яка інша країна світу.</span>
+                </div>
+                <div class="facts__item">
+                    <img class="facts__image" src="img/fact_vatican.jpg" alt="Площа Святого Петра у Ватикані">
+                    <span class="facts__description">Ватикан – найменша країна світу за площею та населенням.</span>
+                </div>
+                <div class="facts__item">
+                    <img class="facts__image" src="img/fact_iceland.jpg" alt="Водоспад в Ісландії">
+                    <span class="facts__description">Ісландія використовує геотермальну енергію для обігріву близько 90 % будинків.</span>
+                </div>
+                <div class="facts__item">
+                    <img class="facts__image" src="img/fact_liechtenstein.jpg" alt="Вулиця міста Вадуц">
+                    <span class="facts__description">Ліхтенштейн оточений країнами, які самі не мають виходу до моря.</span>
+                </div>
+                <div class="facts__item">
+                    <img class="facts__image" src="img/fact_denmark.jpg" alt="Набережна в Копенгагені">
+                    <span class="facts__description">Данія має понад 400 островів, але люди живуть приблизно на 70 з них.</span>
+                </div>
+                <div class="facts__item">
+                    <img class="facts__image" src="img/fact_nepal.jpg" alt="Молитовні прапорці в горах Непалу">
+                    <span class="facts__description">Непал – єдина країна світу, державний прапор якої не прямокутний.</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p><a href="sitemap.html" class="footer__link">Карта сайту</a> | <a href="contact.html" class="footer__link">Контакти</a></p>
+        <p>Географічний довідник, 2026</p>
+    </footer>
+</body>
+</html>

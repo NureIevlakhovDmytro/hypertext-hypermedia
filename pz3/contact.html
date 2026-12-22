@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Зворотний зв’язок">
+    <meta name="author" content="Євлахов Д. Ю.">
+    <title>Контакти</title>
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/flex.css">
+    <!--[if lte IE 9]>
+    <script src="js/ie.js"></script>
+    <link rel="stylesheet" href="css/ie.css">
+    <![endif]-->
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="header__title">Географічний довідник країн світу</a>
+        <nav class="header__nav">
+            <ul class="header__nav-list">
+                <li class="header__nav-item"><a href="index.html" class="header__nav-link">Головна</a></li>
+                <li class="header__nav-item"><a href="countries.html" class="header__nav-link">Країни</a></li>
+                <li class="header__nav-item"><a href="facts.html" class="header__nav-link">Факти</a></li>
+                <li class="header__nav-item"><a href="contact.html" class="header__nav-link header__nav-link--active">Контакти</a></li>
+            </ul>
+        </nav>
+        <form action="countries.html" method="get" class="search">
+            <label for="q" class="search__label">Пошук країни</label>
+            <input type="search" id="q" name="q" size="27" placeholder="Наприклад, Італія" class="search__input">
+            <button type="submit" class="search__button">Знайти</button>
+        </form>
+    </header>
+    <main class="main">
+        <h1 class="main__title">Контакти</h1>
+        <section class="main__section">
+            <p>Якщо ви помітили помилку в даних або маєте запитання, напишіть нам.</p>
+            <p>Електронна пошта: <a href="mailto:info@geographicguide.com">info@geographicguide.com</a></p>
+        </section>
+        <section class="main__section feedback">
+            <h2>Форма зворотного зв’язку</h2>
+            <form action="#" method="post" class="feedback__form" id="feedback">
+                <label for="name">Ім’я</label>
+                <input type="text" id="name" name="name" required>
+                <label for="email">Електронна пошта</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                <label for="text">Повідомлення</label>
+                <textarea id="text" name="text" rows="5" required></textarea>
+                <button type="submit" class="button">Надіслати</button>
+                <button type="reset" class="button button--light">Очистити</button>
+            </form>
+            <p id="message" class="message"></p>
+        </section>
+    </main>
+    <footer class="footer">
+        <p><a href="sitemap.html" class="footer__link">Карта сайту</a> | <a href="contact.html" class="footer__link">Контакти</a></p>
+        <p>Географічний довідник, 2026</p>
+    </footer>
+    <script src="js/feedback.js"></script>
+</body>
+</html>
