@@ -1,0 +1,52 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+h1 {
+    font-size: 24px;
+}
+h2 {
+    font-size: 20px;
+}
+.box {
+    display: flex;
+    background: #ddd;
+}
+.w200 { width: 200px; }
+.w360 { width: 360px; }
+.w600 { width: 600px; }
+.one, .two {
+    padding: 20px 0;
+    text-align: center;
+    color: #fff;
+}
+.one { background: #1f5a8a; }
+.two { background: #2e7d4f; }
+
+/* зменшення: другий блок стискається втричі сильніше */
+.shrink .one { flex: 0 1 300px; }
+.shrink .two { flex: 0 3 300px; }
+
+/* збільшення: перший блок отримує втричі більше вільного місця */
+.grow .one { flex: 3 0 100px; }
+.grow .two { flex: 1 0 100px; }
+
+/* контейнер за рисунком */
+.blocks {
+    display: flex;
+    flex-wrap: wrap;
+    width: 600px;
+    border: 3px solid #000;
+    border-radius: 24px 24px 0 0;
+    overflow: hidden;
+    text-align: center;
+}
+.blocks div {
+    flex: 1 1 33%;
+    padding: 28px 0;
+}
+.blocks .a { order: 1; flex-basis: 50%; background: tomato; }
+.blocks .d { order: 2; flex-basis: 50%; background: orange; }
+.blocks .v { order: 3; background: rebeccapurple; }
+.blocks .b { order: 4; background: steelblue; }
+.blocks .g { order: 5; background: green; }

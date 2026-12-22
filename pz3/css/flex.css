@@ -1,0 +1,79 @@
+/* шапка: назва, меню і пошук в одному рядку */
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+}
+.header__title {
+    font-size: 22px;
+}
+.header__nav-list {
+    display: flex;
+    margin: 0;
+}
+
+/* головна сторінка: короткі підсумки */
+.summary {
+    display: flex;
+    justify-content: space-between;
+}
+.summary__item {
+    flex: 1;
+    margin: 0 8px 16px;
+    padding: 12px;
+    border-radius: 8px;
+    background: #e8eef5;
+}
+
+/* головна сторінка: відео вдвічі ширше за аудіо */
+.media {
+    display: flex;
+}
+.media__item {
+    flex-grow: 1;
+    flex-basis: 0;
+    margin: 0 10px;
+}
+.media__item:first-child {
+    flex-grow: 2;
+}
+
+/* сторінка «Країни»: картки заповнюють рядок */
+.country-list__item {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 200px;
+    width: auto;
+}
+.country-list__flag {
+    align-self: center;
+}
+.country-list__item a {
+    margin-top: auto;
+}
+.facts__item {
+    flex: 1 1 280px;
+}
+
+/* телефони */
+@media (max-width: 900px) {
+    .header {
+        flex-direction: column;
+        padding: 16px 10px;
+    }
+    .header__nav {
+        order: 1;
+        margin-top: 12px;
+    }
+    .search {
+        margin-top: 12px;
+    }
+    .summary, .media {
+        flex-direction: column;
+    }
+    .media__item {
+        flex-basis: auto;
+    }
+}
