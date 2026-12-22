@@ -1,0 +1,36 @@
+/* Стилі для Internet Explorer 9 і старіших версій, які не підтримують flexbox і градієнти */
+header, nav, main, section, article, footer {
+    display: block;
+}
+.header, .footer {
+    background: #1f5a8a;
+}
+.main__section {
+    border: 1px solid #ccc;
+    margin: 12px auto;
+}
+.country-list__item, .facts__item, .trend__item, .media__item {
+    display: inline-block;
+    *display: inline;
+    zoom: 1;
+    vertical-align: top;
+    margin: 8px;
+    width: 180px;
+}
+.facts__item, .trend__item, .media__item {
+    width: 270px;
+}
+.feedback__form label, .feedback__form input, .feedback__form textarea {
+    display: block;
+    margin: 6px auto;
+}
+.country__flag {
+    margin-right: 20px;
+    vertical-align: top;
+}
+.country__table {
+    display: inline-block;
+    *display: inline;
+    zoom: 1;
+    width: auto;
+}
